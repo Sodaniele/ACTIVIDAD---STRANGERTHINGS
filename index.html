@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Stranger Things - DAW</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>Stranger Store</h1>
+        <div class="filtros-container">
+            <input type="number" id="precioMin" placeholder="Precio mín">
+            <input type="text" id="categoria" placeholder="Categoría">
+            <input type="text" id="marca" placeholder="Marca">
+            <button id="btnFiltrar">Aplicar Filtro</button>
+        </div>
+    </header>
+
+    <main class="main-layout">
+        <section id="contenedor-productos" class="grid-productos"></section>
+
+        <aside class="carrito-sidebar">
+            <h2>🛒 Carrito</h2>
+            <div id="lista-carrito"></div>
+            <hr>
+            <p id="total-precio">Total: 0€</p>
+            <button id="btnComprar">Comprar</button>
+        </aside>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
